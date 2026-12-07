@@ -6,7 +6,7 @@
 
 Learn AR with Specs, Round 2 · Lens Studio 5.25 · Spectacles Interaction Kit · UI Kit · TypeScript · LEAF tests
 
-[Demo video](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0) · [Design brief](devpost/design-brief.md) · [LEAF results](devpost/leaf-results.md) · [Release v1.0](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0)
+[Demo video](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0) · [Pitch deck](docs/SiteSight-deck.pptx) · [Design brief](devpost/design-brief.md) · [LEAF results](devpost/leaf-results.md) · [Release v1.0](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0)
 
 <a href="https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0"><img src="docs/media/poster.png" alt="Play the SiteSight demo video (2 minutes 13 seconds)" width="760" /></a>
 
@@ -110,6 +110,7 @@ Details and log lines: [`devpost/leaf-results.md`](devpost/leaf-results.md).
 | `.agents/skills/plan-lens/`, `agent/skills/plan-lens/` | The planning skill pack used for the brief |
 | `Packages/` | Interaction Kit, UI Kit, LEAF and other Lens Studio packages |
 | `docs/media/` | Screenshots, GIF, poster and thumbnail from the preview |
+| `docs/SiteSight-deck.pptx`, `scripts/make-deck.py` | Pitch deck and the script that builds it |
 
 ## Honest limits and next steps
 
