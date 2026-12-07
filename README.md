@@ -6,9 +6,9 @@
 
 Learn AR with Specs, Round 2 · Lens Studio 5.25 · Spectacles Interaction Kit · UI Kit · TypeScript · LEAF tests
 
-[Demo video](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0) · [Pitch deck](docs/SiteSight-deck.pptx) · [Design brief](devpost/design-brief.md) · [LEAF results](devpost/leaf-results.md) · [Release v1.0](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0)
+[Demo video](https://youtu.be/n7Ceya9WB18) · [Pitch deck](docs/SiteSight-deck.pptx) · [Design brief](devpost/design-brief.md) · [LEAF results](devpost/leaf-results.md) · [Release v1.0](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0)
 
-<a href="https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0"><img src="docs/media/poster.png" alt="Play the SiteSight demo video (2 minutes 13 seconds)" width="760" /></a>
+<a href="https://youtu.be/n7Ceya9WB18"><img src="docs/media/poster.png" alt="Play the SiteSight demo video (2 minutes 13 seconds)" width="760" /></a>
 
 </div>
 
@@ -55,7 +55,7 @@ All taken from the Lens Studio Specs preview.
 
 ## Try it in 60 seconds
 
-No install: watch the [demo video](https://github.com/TUSHARARORATA/sitesight-specs/releases/tag/v1.0).
+No install: watch the [demo video on YouTube](https://youtu.be/n7Ceya9WB18).
 
 In Lens Studio:
 
